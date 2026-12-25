@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "LuaProt OG Dash",
+  "version": "1.0.2",
+  "description": "Brings the old V3 look back to the LuaProt dashboard. Made by vasty.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://luaprot.net/*"
+      ],
+      "css": [
+        "theme.css"
+      ],
+      "js": [
+        "theme.js"
+      ],
+      "run_at": "document_end"
+    }
+  ]
+}
