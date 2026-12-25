@@ -1,8 +1,8 @@
 # LuaProt OG Dash
 
-Brings the old LuaProt V3 dashboard back. It's a small browser extension that restyles the current dashboard on luaprot.net, so your real data and buttons keep working.
+Brings the old LuaProt V3 dashboard back. It restyles the current dashboard on luaprot.net, so your real data and buttons keep working. Use it as a browser extension or a Tampermonkey script.
 
-**[Download the latest release](https://github.com/SurgeDid/Luaprot-Old-Dashboard/releases/latest)** for Brave, Chrome, Edge or Firefox
+**[Download the extension](https://github.com/SurgeDid/Luaprot-Old-Dashboard/releases/latest)** or **[install the Tampermonkey script](https://github.com/SurgeDid/Luaprot-Old-Dashboard/raw/main/luaprot-og-dash.user.js)**
 
 ## Features
 
@@ -15,10 +15,13 @@ Brings the old LuaProt V3 dashboard back. It's a small browser extension that re
 
 ## Install
 
-| Browser | File to download |
+Pick one. Don't use the extension and the script at the same time.
+
+| Browser | What to get |
 |---|---|
 | Brave, Chrome, Edge | the `chromium` zip |
 | Firefox 140 or newer | the `.xpi` file |
+| Any browser with Tampermonkey | the `.user.js` script |
 
 ### Brave, Chrome and Edge
 
@@ -37,25 +40,36 @@ Keep the folder where it is, or the extension will stop working.
 3. Click **Add**
 4. Refresh your LuaProt tab
 
+### Tampermonkey
+
+1. Install [Tampermonkey](https://www.tampermonkey.net)
+2. [Click here to install the script](https://github.com/SurgeDid/Luaprot-Old-Dashboard/raw/main/luaprot-og-dash.user.js)
+3. Click **Install**
+4. Refresh your LuaProt tab
+
+If nothing changes in Brave, Chrome or Edge, right-click the Tampermonkey icon, choose **Manage extension** and turn on **Allow User Scripts**. On older versions, turn on **Developer mode** instead.
+
 ## Update
 
 **Brave, Chrome and Edge:** replace the files in your folder with the new ones, click the reload arrow on the extension's card, then refresh LuaProt.
 
 **Firefox:** install the new `.xpi` over the old one, then refresh LuaProt.
 
+**Tampermonkey:** click the install link again and choose **Update**, then refresh LuaProt.
+
 ## FAQ
 
 **Is it safe?**
-It only runs on luaprot.net and doesn't collect or send any data. The code is all here if you want to check it: `theme.css` does the styling and `theme.js` handles the few things CSS can't.
+It only runs on luaprot.net and doesn't collect or send any data. The code is all here if you want to check it: `theme.css` does the styling and `theme.js` handles the few things CSS can't. The Tampermonkey script is those two files in one.
 
 **How does it get my plan limits?**
 It briefly opens LuaProt's own "Hub statistics" window in the background, reads the numbers and closes it.
 
 **Why don't LuaProt's colour themes work?**
-This theme overrides most of them. Turn the extension off to use them.
+This theme overrides most of them. Turn it off to use them.
 
 **How do I go back to the new dashboard?**
-Turn the extension off and refresh.
+Turn the extension or script off and refresh.
 
 **Something looks broken**
 LuaProt probably changed its dashboard. [Open an issue](https://github.com/SurgeDid/Luaprot-Old-Dashboard/issues) with a screenshot, and hide your email and any keys first.
