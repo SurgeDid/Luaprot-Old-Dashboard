@@ -1,0 +1,55 @@
+# LuaProt OG Dash
+
+Brings the old LuaProt V3 dashboard back. It's a small browser extension that restyles the current dashboard on luaprot.net, so your real data and buttons keep working.
+
+**[Download the latest release](https://github.com/SurgeDid/Luaprot-Old-Dashboard/releases/latest)**
+
+## Features
+
+- **Classic look:** black theme, bordered cards and the old font on every dashboard page
+- **Old sidebar:** with the V3 badge, plus your plan badge in the top bar
+- **Overview:** stat cards with icons and the old chart colours
+- **Hubs:** your hub, script and obfuscation limits at the top, with each hub in its own card
+- **Keys:** coloured tags for active, expired, frozen and blacklisted keys
+- **Menus and dialogs:** restyled to match
+
+## Install
+
+Works in Brave, Chrome and other Chromium browsers.
+
+1. Download the zip from the [latest release](https://github.com/SurgeDid/Luaprot-Old-Dashboard/releases/latest) and extract it
+2. Go to `brave://extensions` or `chrome://extensions`
+3. Turn on **Developer mode**
+4. Click **Load unpacked** and pick the folder that has `manifest.json` in it
+5. Refresh your LuaProt tab
+
+Keep the folder where it is, or the extension will stop working.
+
+## Update
+
+1. Download the new release and replace the files in your folder
+2. Click the reload arrow on the extension's card
+3. Refresh your LuaProt tab
+
+## FAQ
+
+**Is it safe?**
+It only runs on luaprot.net and doesn't collect or send any data. The code is all here if you want to check it: `theme.css` does the styling and `theme.js` handles the few things CSS can't.
+
+**How does it get my plan limits?**
+It briefly opens LuaProt's own "Hub statistics" window in the background, reads the numbers and closes it.
+
+**Why don't LuaProt's colour themes work?**
+This theme overrides most of them. Turn the extension off to use them.
+
+**How do I go back to the new dashboard?**
+Turn the extension off and refresh.
+
+**Something looks broken**
+LuaProt probably changed its dashboard. [Open an issue](https://github.com/SurgeDid/Luaprot-Old-Dashboard/issues) with a screenshot.
+
+## Credits
+
+Made by vasty. Icons from [Lucide](https://lucide.dev).
+
+Unofficial and not affiliated with LuaProt.
