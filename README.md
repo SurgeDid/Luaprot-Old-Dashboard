@@ -2,7 +2,7 @@
 
 Brings the old LuaProt V3 dashboard back. It's a small browser extension that restyles the current dashboard on luaprot.net, so your real data and buttons keep working.
 
-**[Download the latest release](https://github.com/SurgeDid/Luaprot-Old-Dashboard/releases/latest)**
+**[Download the latest release](https://github.com/SurgeDid/Luaprot-Old-Dashboard/releases/latest)** for Brave, Chrome, Edge or Firefox
 
 ## Features
 
@@ -15,21 +15,33 @@ Brings the old LuaProt V3 dashboard back. It's a small browser extension that re
 
 ## Install
 
-Works in Brave, Chrome and other Chromium browsers.
+| Browser | File to download |
+|---|---|
+| Brave, Chrome, Edge | the `chromium` zip |
+| Firefox 140 or newer | the `.xpi` file |
 
-1. Download the zip from the [latest release](https://github.com/SurgeDid/Luaprot-Old-Dashboard/releases/latest) and extract it
-2. Go to `brave://extensions` or `chrome://extensions`
+### Brave, Chrome and Edge
+
+1. Download the `chromium` zip from the [latest release](https://github.com/SurgeDid/Luaprot-Old-Dashboard/releases/latest) and extract it
+2. Go to `brave://extensions`, `chrome://extensions` or `edge://extensions`
 3. Turn on **Developer mode**
 4. Click **Load unpacked** and pick the folder that has `manifest.json` in it
 5. Refresh your LuaProt tab
 
 Keep the folder where it is, or the extension will stop working.
 
+### Firefox
+
+1. Download the `.xpi` file from the [latest release](https://github.com/SurgeDid/Luaprot-Old-Dashboard/releases/latest)
+2. If Firefox doesn't ask to install it, drag the file into a Firefox window
+3. Click **Add**
+4. Refresh your LuaProt tab
+
 ## Update
 
-1. Download the new release and replace the files in your folder
-2. Click the reload arrow on the extension's card
-3. Refresh your LuaProt tab
+**Brave, Chrome and Edge:** replace the files in your folder with the new ones, click the reload arrow on the extension's card, then refresh LuaProt.
+
+**Firefox:** install the new `.xpi` over the old one, then refresh LuaProt.
 
 ## FAQ
 
@@ -46,7 +58,7 @@ This theme overrides most of them. Turn the extension off to use them.
 Turn the extension off and refresh.
 
 **Something looks broken**
-LuaProt probably changed its dashboard. [Open an issue](https://github.com/SurgeDid/Luaprot-Old-Dashboard/issues) with a screenshot.
+LuaProt probably changed its dashboard. [Open an issue](https://github.com/SurgeDid/Luaprot-Old-Dashboard/issues) with a screenshot, and hide your email and any keys first.
 
 ## Credits
 
